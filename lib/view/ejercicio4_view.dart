@@ -140,7 +140,7 @@ class Ejercicio4Pagina extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text('Estadisticas de 10 valores'),
-        backgroundColor: Colors.deepPurple,
+        backgroundColor: const Color.fromARGB(255, 103, 85, 134),
       ),
       body: SingleChildScrollView(
         child: Padding(
